@@ -27,7 +27,7 @@ RUN for i in 1 2 3; do \
       sleep $((i * 30)); \
     done
 
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 RUN apk add --no-cache wget \
     && addgroup -S app \
     && adduser -S app -G app \
