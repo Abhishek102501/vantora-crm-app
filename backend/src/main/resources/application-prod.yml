@@ -1,0 +1,22 @@
+# Production profile: fail closed. Activate with SPRING_PROFILES_ACTIVE=prod.
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+app:
+  cookie:
+    secure: true
+  mail:
+    enabled: true
+  demo:
+    enabled: false
+    password: ""
+
+logging:
+  level:
+    root: INFO
+    org.springframework: WARN
+    org.hibernate.SQL: WARN
+    com.mtcrm: INFO

@@ -1,0 +1,12 @@
+# Local full-stack Docker profile (Mailpit + Nginx). Not for production.
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+logging:
+  level:
+    root: INFO
+    org.springframework.data.jpa.repository.query: WARN
+    org.hibernate.SQL: WARN
