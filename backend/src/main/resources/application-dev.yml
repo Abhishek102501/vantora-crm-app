@@ -1,0 +1,21 @@
+app:
+  demo:
+    enabled: ${DEMO_ENABLED:false}
+    password: ${DEMO_PASSWORD:}
+spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+logging:
+  level:
+    org.springframework.context.support: DEBUG
+    org.springframework.data.repository.config: DEBUG
+    org.springframework.data.repository.core.support: DEBUG
+    org.springframework.data.jpa.repository.query: DEBUG
+    org.hibernate.SQL: ${SQL_LOG_LEVEL:WARN}
